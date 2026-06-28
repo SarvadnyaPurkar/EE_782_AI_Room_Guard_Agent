@@ -1,0 +1,1029 @@
+2025-09-28 14:33:00,864 [INFO] Loaded enrollments: ['Aman']
+2025-09-28 14:33:01,029 [INFO] TTS engine available and ready.
+2025-09-28 14:33:01,029 [DEBUG] VoiceActivator config: repeats=1 debounce=3.0 chunk=3.0 fuzzy=0.40 asr=speech_recognition
+2025-09-28 14:33:01,030 [DEBUG] Event: {'type': 'system_initialized', 'timestamp': '2025-09-28T09:03:01.029343Z'}
+2025-09-28 14:33:01,030 [DEBUG] Enter listen loop (sd backend) asr=speech_recognition
+2025-09-28 14:33:01,030 [INFO] VoiceActivator listening started
+2025-09-28 14:33:01,031 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:33:01,031 [DEBUG] Logged event: {'type': 'listener_started', 'asr_backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:03:01.031347Z'}
+2025-09-28 14:33:01,034 [DEBUG] Started TTS thread for: 'Security system ready. Say 'guard my room' to activate guard mode.'
+2025-09-28 14:33:01,034 [DEBUG] Event: {'type': 'system_started', 'timestamp': '2025-09-28T09:03:01.034747Z'}
+2025-09-28 14:33:01,077 [INFO] TTS speaking: 'Security system ready. Say 'guard my room' to activate guard mode.'
+2025-09-28 14:33:04,986 [DEBUG] No speech recognized in chunk
+2025-09-28 14:33:04,986 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:33:06,975 [INFO] TTS completed: 'Security system ready. Say 'guard my room' to activate guard mode.'
+2025-09-28 14:33:10,125 [DEBUG] No speech recognized in chunk
+2025-09-28 14:33:10,126 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:33:13,967 [DEBUG] No speech recognized in chunk
+2025-09-28 14:33:13,968 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:33:17,744 [DEBUG] No speech recognized in chunk
+2025-09-28 14:33:17,744 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:33:21,715 [DEBUG] No speech recognized in chunk
+2025-09-28 14:33:21,716 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:33:25,730 [DEBUG] No speech recognized in chunk
+2025-09-28 14:33:25,731 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:33:29,837 [INFO] Recognized: guard my room
+2025-09-28 14:33:29,838 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'guard my room', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:03:29.837132Z'}
+2025-09-28 14:33:29,838 [DEBUG] DEBOUNCE: phrase='guard my room' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:33:29,838 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:33:29,838 [DEBUG] MATCH (substring) text='guard my room' phrase='guard my room'
+2025-09-28 14:33:29,839 [DEBUG] Jaccard(text,phrase) = 0.000 for text='guard my room' phrase='stop guarding'
+2025-09-28 14:33:29,839 [DEBUG] Jaccard(text,phrase) = 0.000 for text='guard my room' phrase='disarm'
+2025-09-28 14:33:29,839 [DEBUG] MATCH CHECK: phrase='guard my room' is_activation=True is_deactivation=False
+2025-09-28 14:33:29,839 [INFO] Activation phrase accepted: 'guard my room'
+2025-09-28 14:33:29,839 [DEBUG] Logged event: {'type': 'guard_activated', 'mode': 'guard', 'timestamp': '2025-09-28T09:03:29.839135Z'}
+2025-09-28 14:33:29,839 [INFO] Guard state changed -> activated
+2025-09-28 14:33:29,840 [INFO] >>> GUARD MODE: ON  (Guarding active) >>>
+2025-09-28 14:33:29,841 [DEBUG] Event: {'type': 'guard_activated', 'method': 'voice', 'timestamp': '2025-09-28T09:03:29.840135Z'}
+2025-09-28 14:33:29,842 [DEBUG] Started TTS thread for: 'Guard mode activated. Monitoring for intruders.'
+2025-09-28 14:33:29,892 [INFO] TTS speaking: 'Guard mode activated. Monitoring for intruders.'
+2025-09-28 14:33:34,551 [INFO] TTS completed: 'Guard mode activated. Monitoring for intruders.'
+2025-09-28 14:33:35,162 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:33:38,092 [DEBUG] Event: {'type': 'intrusion_started', 'reason': 'unknown_detected', 'timestamp': '2025-09-28T09:03:38.091081Z'}
+2025-09-28 14:33:38,094 [DEBUG] Started TTS thread for: 'Who are you?'
+2025-09-28 14:33:38,162 [INFO] TTS speaking: 'Who are you?'
+2025-09-28 14:33:40,034 [INFO] TTS completed: 'Who are you?'
+2025-09-28 14:33:42,980 [DEBUG] Event: {'type': 'intrusion_ended', 'timestamp': '2025-09-28T09:03:42.979039Z'}
+2025-09-28 14:33:43,845 [DEBUG] No speech recognized in chunk
+2025-09-28 14:33:43,846 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:33:52,328 [DEBUG] No speech recognized in chunk
+2025-09-28 14:33:52,328 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:33:57,375 [DEBUG] No speech recognized in chunk
+2025-09-28 14:33:57,376 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:34:03,366 [DEBUG] No speech recognized in chunk
+2025-09-28 14:34:03,366 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:34:05,488 [DEBUG] Event: {'type': 'intrusion_started', 'reason': 'unknown_detected', 'timestamp': '2025-09-28T09:04:05.487240Z'}
+2025-09-28 14:34:05,490 [DEBUG] Started TTS thread for: 'Who are you?'
+2025-09-28 14:34:05,548 [INFO] TTS speaking: 'Who are you?'
+2025-09-28 14:34:07,362 [INFO] TTS completed: 'Who are you?'
+2025-09-28 14:34:10,885 [DEBUG] Event: {'type': 'escalation', 'level': 2, 'msg': 'please_leave', 'timestamp': '2025-09-28T09:04:10.884646Z'}
+2025-09-28 14:34:10,887 [DEBUG] Started TTS thread for: 'Please leave immediately!'
+2025-09-28 14:34:10,949 [INFO] TTS speaking: 'Please leave immediately!'
+2025-09-28 14:34:13,324 [INFO] TTS completed: 'Please leave immediately!'
+2025-09-28 14:34:14,420 [DEBUG] No speech recognized in chunk
+2025-09-28 14:34:14,420 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:34:16,057 [DEBUG] Event: {'type': 'escalation', 'level': 3, 'msg': 'alarm_and_snapshot', 'timestamp': '2025-09-28T09:04:16.057231Z'}
+2025-09-28 14:34:16,058 [DEBUG] Started TTS thread for: 'Security breach! Authorities have been notified!'
+2025-09-28 14:34:16,060 [INFO] Alarm started (simpleaudio).
+2025-09-28 14:34:16,139 [DEBUG] Event: {'type': 'snapshot_saved', 'path': 'C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\intruder_snapshot_20250928_090416.jpg', 'timestamp': '2025-09-28T09:04:16.136296Z'}
+2025-09-28 14:34:16,189 [INFO] TTS speaking: 'Security breach! Authorities have been notified!'
+2025-09-28 14:34:20,305 [DEBUG] Event: {'type': 'intrusion_ended', 'timestamp': '2025-09-28T09:04:20.304748Z'}
+2025-09-28 14:34:20,576 [INFO] Alarm stopped.
+2025-09-28 14:34:20,734 [INFO] TTS completed: 'Security breach! Authorities have been notified!'
+2025-09-28 14:34:21,938 [DEBUG] No speech recognized in chunk
+2025-09-28 14:34:21,938 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:34:28,282 [DEBUG] No speech recognized in chunk
+2025-09-28 14:34:28,283 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:34:34,030 [DEBUG] No speech recognized in chunk
+2025-09-28 14:34:34,030 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:34:40,002 [DEBUG] No speech recognized in chunk
+2025-09-28 14:34:40,003 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:34:47,075 [DEBUG] No speech recognized in chunk
+2025-09-28 14:34:47,075 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:34:51,889 [DEBUG] Event: {'type': 'intrusion_started', 'reason': 'unknown_detected', 'timestamp': '2025-09-28T09:04:51.888875Z'}
+2025-09-28 14:34:51,890 [DEBUG] Started TTS thread for: 'Who are you?'
+2025-09-28 14:34:51,955 [INFO] TTS speaking: 'Who are you?'
+2025-09-28 14:34:53,453 [DEBUG] No speech recognized in chunk
+2025-09-28 14:34:53,453 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:34:53,919 [INFO] TTS completed: 'Who are you?'
+2025-09-28 14:34:57,838 [DEBUG] Event: {'type': 'escalation', 'level': 2, 'msg': 'please_leave', 'timestamp': '2025-09-28T09:04:57.838993Z'}
+2025-09-28 14:34:57,839 [DEBUG] Started TTS thread for: 'Please leave immediately!'
+2025-09-28 14:34:57,902 [INFO] TTS speaking: 'Please leave immediately!'
+2025-09-28 14:35:00,611 [INFO] TTS completed: 'Please leave immediately!'
+2025-09-28 14:35:02,204 [DEBUG] Event: {'type': 'escalation', 'level': 3, 'msg': 'alarm_and_snapshot', 'timestamp': '2025-09-28T09:05:02.204699Z'}
+2025-09-28 14:35:02,206 [DEBUG] Started TTS thread for: 'Security breach! Authorities have been notified!'
+2025-09-28 14:35:02,207 [INFO] Alarm started (simpleaudio).
+2025-09-28 14:35:02,281 [DEBUG] Event: {'type': 'snapshot_saved', 'path': 'C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\intruder_snapshot_20250928_090502.jpg', 'timestamp': '2025-09-28T09:05:02.279623Z'}
+2025-09-28 14:35:02,332 [INFO] TTS speaking: 'Security breach! Authorities have been notified!'
+2025-09-28 14:35:05,277 [DEBUG] Event: {'type': 'intrusion_ended', 'timestamp': '2025-09-28T09:05:05.277803Z'}
+2025-09-28 14:35:05,511 [INFO] Alarm stopped.
+2025-09-28 14:35:06,997 [INFO] TTS completed: 'Security breach! Authorities have been notified!'
+2025-09-28 14:35:10,217 [DEBUG] No speech recognized in chunk
+2025-09-28 14:35:10,217 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:35:20,866 [DEBUG] No speech recognized in chunk
+2025-09-28 14:35:20,866 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:35:29,087 [DEBUG] No speech recognized in chunk
+2025-09-28 14:35:29,087 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:35:35,045 [DEBUG] No speech recognized in chunk
+2025-09-28 14:35:35,045 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:35:41,387 [DEBUG] No speech recognized in chunk
+2025-09-28 14:35:41,388 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:35:50,661 [DEBUG] No speech recognized in chunk
+2025-09-28 14:35:50,661 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:36:03,094 [DEBUG] No speech recognized in chunk
+2025-09-28 14:36:03,096 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:36:12,093 [DEBUG] No speech recognized in chunk
+2025-09-28 14:36:12,093 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:36:15,924 [INFO] Recognized: android
+2025-09-28 14:36:15,926 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'android', 'backend': 'speech_recognition', 'mode': 'guard', 'timestamp': '2025-09-28T09:06:15.925910Z'}
+2025-09-28 14:36:15,926 [DEBUG] DEBOUNCE: phrase='android' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:36:15,926 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:36:15,926 [DEBUG] Jaccard(text,phrase) = 0.000 for text='android' phrase='guard my room'
+2025-09-28 14:36:15,926 [DEBUG] Jaccard(text,phrase) = 0.000 for text='android' phrase='start guarding'
+2025-09-28 14:36:15,926 [DEBUG] Jaccard(text,phrase) = 0.000 for text='android' phrase='stop guarding'
+2025-09-28 14:36:15,926 [DEBUG] Jaccard(text,phrase) = 0.000 for text='android' phrase='disarm'
+2025-09-28 14:36:15,926 [DEBUG] MATCH CHECK: phrase='android' is_activation=False is_deactivation=False
+2025-09-28 14:36:15,926 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:36:15,926 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:36:23,860 [DEBUG] No speech recognized in chunk
+2025-09-28 14:36:23,861 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:36:30,735 [DEBUG] No speech recognized in chunk
+2025-09-28 14:36:30,735 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:36:36,708 [DEBUG] No speech recognized in chunk
+2025-09-28 14:36:36,708 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:36:40,633 [DEBUG] No speech recognized in chunk
+2025-09-28 14:36:40,634 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:36:44,416 [DEBUG] No speech recognized in chunk
+2025-09-28 14:36:44,416 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:36:49,645 [DEBUG] No speech recognized in chunk
+2025-09-28 14:36:49,646 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:36:54,490 [DEBUG] No speech recognized in chunk
+2025-09-28 14:36:54,490 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:36:59,826 [DEBUG] No speech recognized in chunk
+2025-09-28 14:36:59,826 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:04,807 [INFO] Recognized: images sev kar diya yah kar
+2025-09-28 14:37:04,808 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'images sev kar diya yah kar', 'backend': 'speech_recognition', 'mode': 'guard', 'timestamp': '2025-09-28T09:07:04.807404Z'}
+2025-09-28 14:37:04,808 [DEBUG] DEBOUNCE: phrase='images sev kar diya yah kar' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:37:04,808 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:37:04,808 [DEBUG] Jaccard(text,phrase) = 0.000 for text='images sev kar diya yah kar' phrase='guard my room'
+2025-09-28 14:37:04,808 [DEBUG] Jaccard(text,phrase) = 0.000 for text='images sev kar diya yah kar' phrase='start guarding'
+2025-09-28 14:37:04,808 [DEBUG] Jaccard(text,phrase) = 0.000 for text='images sev kar diya yah kar' phrase='stop guarding'
+2025-09-28 14:37:04,808 [DEBUG] Jaccard(text,phrase) = 0.000 for text='images sev kar diya yah kar' phrase='disarm'
+2025-09-28 14:37:04,808 [DEBUG] MATCH CHECK: phrase='images sev kar diya yah kar' is_activation=False is_deactivation=False
+2025-09-28 14:37:04,808 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:37:04,808 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:08,745 [DEBUG] No speech recognized in chunk
+2025-09-28 14:37:08,745 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:13,431 [DEBUG] No speech recognized in chunk
+2025-09-28 14:37:13,431 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:17,325 [DEBUG] No speech recognized in chunk
+2025-09-28 14:37:17,326 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:22,318 [INFO] Recognized: top
+2025-09-28 14:37:22,319 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'top', 'backend': 'speech_recognition', 'mode': 'guard', 'timestamp': '2025-09-28T09:07:22.318331Z'}
+2025-09-28 14:37:22,319 [DEBUG] DEBOUNCE: phrase='top' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:37:22,319 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:37:22,319 [DEBUG] Jaccard(text,phrase) = 0.000 for text='top' phrase='guard my room'
+2025-09-28 14:37:22,319 [DEBUG] Jaccard(text,phrase) = 0.000 for text='top' phrase='start guarding'
+2025-09-28 14:37:22,319 [DEBUG] Jaccard(text,phrase) = 0.000 for text='top' phrase='stop guarding'
+2025-09-28 14:37:22,319 [DEBUG] Jaccard(text,phrase) = 0.000 for text='top' phrase='disarm'
+2025-09-28 14:37:22,319 [DEBUG] MATCH CHECK: phrase='top' is_activation=False is_deactivation=False
+2025-09-28 14:37:22,320 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:37:22,320 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:26,352 [INFO] Recognized: stop guarding
+2025-09-28 14:37:26,353 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'stop guarding', 'backend': 'speech_recognition', 'mode': 'guard', 'timestamp': '2025-09-28T09:07:26.352901Z'}
+2025-09-28 14:37:26,353 [DEBUG] DEBOUNCE: phrase='stop guarding' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:37:26,353 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:37:26,353 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop guarding' phrase='guard my room'
+2025-09-28 14:37:26,353 [DEBUG] Jaccard(text,phrase) = 0.333 for text='stop guarding' phrase='start guarding'
+2025-09-28 14:37:26,353 [DEBUG] MATCH (substring) text='stop guarding' phrase='stop guarding'
+2025-09-28 14:37:26,353 [DEBUG] MATCH CHECK: phrase='stop guarding' is_activation=False is_deactivation=True
+2025-09-28 14:37:26,353 [INFO] Deactivation phrase accepted: 'stop guarding'
+2025-09-28 14:37:26,354 [DEBUG] Logged event: {'type': 'guard_deactivated', 'mode': 'idle', 'timestamp': '2025-09-28T09:07:26.353782Z'}
+2025-09-28 14:37:26,354 [INFO] Guard state changed -> deactivated
+2025-09-28 14:37:26,355 [INFO] <<< GUARD MODE: OFF (Idle) <<<
+2025-09-28 14:37:26,355 [DEBUG] Event: {'type': 'guard_deactivated', 'method': 'voice', 'timestamp': '2025-09-28T09:07:26.355773Z'}
+2025-09-28 14:37:26,862 [DEBUG] Started TTS thread for: 'Guard mode deactivated.'
+2025-09-28 14:37:26,862 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:26,909 [INFO] TTS speaking: 'Guard mode deactivated.'
+2025-09-28 14:37:29,393 [INFO] TTS completed: 'Guard mode deactivated.'
+2025-09-28 14:37:30,804 [DEBUG] No speech recognized in chunk
+2025-09-28 14:37:30,804 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:34,723 [DEBUG] No speech recognized in chunk
+2025-09-28 14:37:34,723 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:38,673 [DEBUG] No speech recognized in chunk
+2025-09-28 14:37:38,673 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:42,693 [DEBUG] No speech recognized in chunk
+2025-09-28 14:37:42,693 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:46,946 [DEBUG] No speech recognized in chunk
+2025-09-28 14:37:46,946 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:50,858 [DEBUG] No speech recognized in chunk
+2025-09-28 14:37:50,858 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:37:57,639 [DEBUG] No speech recognized in chunk
+2025-09-28 14:37:57,639 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:01,589 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:01,589 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:06,244 [INFO] Recognized: aur fir to
+2025-09-28 14:38:06,245 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'aur fir to', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:08:06.245855Z'}
+2025-09-28 14:38:06,245 [DEBUG] DEBOUNCE: phrase='aur fir to' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:38:06,245 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:38:06,246 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur fir to' phrase='guard my room'
+2025-09-28 14:38:06,246 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur fir to' phrase='start guarding'
+2025-09-28 14:38:06,246 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur fir to' phrase='stop guarding'
+2025-09-28 14:38:06,246 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur fir to' phrase='disarm'
+2025-09-28 14:38:06,246 [DEBUG] MATCH CHECK: phrase='aur fir to' is_activation=False is_deactivation=False
+2025-09-28 14:38:06,246 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:38:06,246 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:10,283 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:10,283 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:14,433 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:14,433 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:18,209 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:18,209 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:22,088 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:22,088 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:25,939 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:25,939 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:29,876 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:29,876 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:34,773 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:34,773 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:38,624 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:38,624 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:43,057 [INFO] Recognized: while the person is
+2025-09-28 14:38:43,058 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'while the person is', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:08:43.058436Z'}
+2025-09-28 14:38:43,058 [DEBUG] DEBOUNCE: phrase='while the person is' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:38:43,059 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:38:43,059 [DEBUG] Jaccard(text,phrase) = 0.000 for text='while the person is' phrase='guard my room'
+2025-09-28 14:38:43,059 [DEBUG] Jaccard(text,phrase) = 0.000 for text='while the person is' phrase='start guarding'
+2025-09-28 14:38:43,059 [DEBUG] Jaccard(text,phrase) = 0.000 for text='while the person is' phrase='stop guarding'
+2025-09-28 14:38:43,059 [DEBUG] Jaccard(text,phrase) = 0.000 for text='while the person is' phrase='disarm'
+2025-09-28 14:38:43,059 [DEBUG] MATCH CHECK: phrase='while the person is' is_activation=False is_deactivation=False
+2025-09-28 14:38:43,059 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:38:43,059 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:46,856 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:46,856 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:50,687 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:50,687 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:54,592 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:54,592 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:38:58,576 [DEBUG] No speech recognized in chunk
+2025-09-28 14:38:58,577 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:02,719 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:02,719 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:06,479 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:06,479 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:10,335 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:10,335 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:15,968 [INFO] Recognized: camera on
+2025-09-28 14:39:15,969 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'camera on', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:09:15.969567Z'}
+2025-09-28 14:39:15,970 [DEBUG] DEBOUNCE: phrase='camera on' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:39:15,970 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:39:15,970 [DEBUG] Jaccard(text,phrase) = 0.000 for text='camera on' phrase='guard my room'
+2025-09-28 14:39:15,970 [DEBUG] Jaccard(text,phrase) = 0.000 for text='camera on' phrase='start guarding'
+2025-09-28 14:39:15,970 [DEBUG] Jaccard(text,phrase) = 0.000 for text='camera on' phrase='stop guarding'
+2025-09-28 14:39:15,970 [DEBUG] Jaccard(text,phrase) = 0.000 for text='camera on' phrase='disarm'
+2025-09-28 14:39:15,970 [DEBUG] MATCH CHECK: phrase='camera on' is_activation=False is_deactivation=False
+2025-09-28 14:39:15,970 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:39:15,970 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:19,737 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:19,737 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:23,680 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:23,680 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:27,467 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:27,468 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:31,584 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:31,585 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:35,659 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:35,659 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:39,663 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:39,663 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:45,813 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:45,813 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:49,816 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:49,816 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:55,134 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:55,134 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:39:59,069 [DEBUG] No speech recognized in chunk
+2025-09-28 14:39:59,069 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:02,848 [DEBUG] No speech recognized in chunk
+2025-09-28 14:40:02,849 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:06,703 [DEBUG] No speech recognized in chunk
+2025-09-28 14:40:06,704 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:10,837 [DEBUG] No speech recognized in chunk
+2025-09-28 14:40:10,837 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:16,681 [INFO] Recognized: aur kya kar rahe hain
+2025-09-28 14:40:16,682 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'aur kya kar rahe hain', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:10:16.681293Z'}
+2025-09-28 14:40:16,683 [DEBUG] DEBOUNCE: phrase='aur kya kar rahe hain' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:40:16,683 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:40:16,683 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur kya kar rahe hain' phrase='guard my room'
+2025-09-28 14:40:16,683 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur kya kar rahe hain' phrase='start guarding'
+2025-09-28 14:40:16,683 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur kya kar rahe hain' phrase='stop guarding'
+2025-09-28 14:40:16,683 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur kya kar rahe hain' phrase='disarm'
+2025-09-28 14:40:16,683 [DEBUG] MATCH CHECK: phrase='aur kya kar rahe hain' is_activation=False is_deactivation=False
+2025-09-28 14:40:16,683 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:40:16,683 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:20,825 [DEBUG] No speech recognized in chunk
+2025-09-28 14:40:20,825 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:24,906 [DEBUG] No speech recognized in chunk
+2025-09-28 14:40:24,906 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:28,859 [DEBUG] No speech recognized in chunk
+2025-09-28 14:40:28,859 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:34,958 [INFO] Recognized: fir yah enrollment wala ho gaya
+2025-09-28 14:40:34,959 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'fir yah enrollment wala ho gaya', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:10:34.958102Z'}
+2025-09-28 14:40:34,959 [DEBUG] DEBOUNCE: phrase='fir yah enrollment wala ho gaya' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:40:34,959 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:40:34,959 [DEBUG] Jaccard(text,phrase) = 0.000 for text='fir yah enrollment wala ho gaya' phrase='guard my room'
+2025-09-28 14:40:34,959 [DEBUG] Jaccard(text,phrase) = 0.000 for text='fir yah enrollment wala ho gaya' phrase='start guarding'
+2025-09-28 14:40:34,959 [DEBUG] Jaccard(text,phrase) = 0.000 for text='fir yah enrollment wala ho gaya' phrase='stop guarding'
+2025-09-28 14:40:34,959 [DEBUG] Jaccard(text,phrase) = 0.000 for text='fir yah enrollment wala ho gaya' phrase='disarm'
+2025-09-28 14:40:34,959 [DEBUG] MATCH CHECK: phrase='fir yah enrollment wala ho gaya' is_activation=False is_deactivation=False
+2025-09-28 14:40:34,959 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:40:34,959 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:38,881 [DEBUG] No speech recognized in chunk
+2025-09-28 14:40:38,881 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:43,953 [INFO] Recognized: vidmate
+2025-09-28 14:40:43,954 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'vidmate', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:10:43.954234Z'}
+2025-09-28 14:40:43,954 [DEBUG] DEBOUNCE: phrase='vidmate' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:40:43,954 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:40:43,954 [DEBUG] Jaccard(text,phrase) = 0.000 for text='vidmate' phrase='guard my room'
+2025-09-28 14:40:43,955 [DEBUG] Jaccard(text,phrase) = 0.000 for text='vidmate' phrase='start guarding'
+2025-09-28 14:40:43,955 [DEBUG] Jaccard(text,phrase) = 0.000 for text='vidmate' phrase='stop guarding'
+2025-09-28 14:40:43,955 [DEBUG] Jaccard(text,phrase) = 0.000 for text='vidmate' phrase='disarm'
+2025-09-28 14:40:43,955 [DEBUG] MATCH CHECK: phrase='vidmate' is_activation=False is_deactivation=False
+2025-09-28 14:40:43,955 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:40:43,955 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:47,928 [DEBUG] No speech recognized in chunk
+2025-09-28 14:40:47,928 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:51,688 [DEBUG] No speech recognized in chunk
+2025-09-28 14:40:51,689 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:55,689 [DEBUG] No speech recognized in chunk
+2025-09-28 14:40:55,689 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:40:59,640 [DEBUG] No speech recognized in chunk
+2025-09-28 14:40:59,640 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:03,737 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:03,738 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:07,593 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:07,594 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:11,429 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:11,429 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:18,066 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:18,066 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:21,957 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:21,958 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:25,855 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:25,856 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:33,000 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:33,000 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:36,926 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:36,926 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:40,830 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:40,830 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:44,645 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:44,645 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:48,404 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:48,404 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:52,576 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:52,576 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:41:56,796 [DEBUG] No speech recognized in chunk
+2025-09-28 14:41:56,796 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:01,111 [DEBUG] No speech recognized in chunk
+2025-09-28 14:42:01,111 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:05,444 [INFO] Recognized: current alarm
+2025-09-28 14:42:05,445 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'current alarm', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:12:05.445243Z'}
+2025-09-28 14:42:05,446 [DEBUG] DEBOUNCE: phrase='current alarm' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:42:05,446 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:42:05,446 [DEBUG] Jaccard(text,phrase) = 0.000 for text='current alarm' phrase='guard my room'
+2025-09-28 14:42:05,446 [DEBUG] Jaccard(text,phrase) = 0.000 for text='current alarm' phrase='start guarding'
+2025-09-28 14:42:05,446 [DEBUG] Jaccard(text,phrase) = 0.000 for text='current alarm' phrase='stop guarding'
+2025-09-28 14:42:05,446 [DEBUG] Jaccard(text,phrase) = 0.000 for text='current alarm' phrase='disarm'
+2025-09-28 14:42:05,446 [DEBUG] MATCH CHECK: phrase='current alarm' is_activation=False is_deactivation=False
+2025-09-28 14:42:05,446 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:42:05,446 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:09,950 [INFO] Recognized: tv activate
+2025-09-28 14:42:09,950 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'tv activate', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:12:09.950045Z'}
+2025-09-28 14:42:09,951 [DEBUG] DEBOUNCE: phrase='tv activate' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:42:09,951 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:42:09,951 [DEBUG] Jaccard(text,phrase) = 0.000 for text='tv activate' phrase='guard my room'
+2025-09-28 14:42:09,951 [DEBUG] Jaccard(text,phrase) = 0.000 for text='tv activate' phrase='start guarding'
+2025-09-28 14:42:09,951 [DEBUG] Jaccard(text,phrase) = 0.000 for text='tv activate' phrase='stop guarding'
+2025-09-28 14:42:09,951 [DEBUG] Jaccard(text,phrase) = 0.000 for text='tv activate' phrase='disarm'
+2025-09-28 14:42:09,951 [DEBUG] MATCH CHECK: phrase='tv activate' is_activation=False is_deactivation=False
+2025-09-28 14:42:09,951 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:42:09,951 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:14,053 [DEBUG] No speech recognized in chunk
+2025-09-28 14:42:14,053 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:18,159 [DEBUG] No speech recognized in chunk
+2025-09-28 14:42:18,159 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:22,058 [DEBUG] No speech recognized in chunk
+2025-09-28 14:42:22,058 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:26,035 [DEBUG] No speech recognized in chunk
+2025-09-28 14:42:26,035 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:29,772 [DEBUG] No speech recognized in chunk
+2025-09-28 14:42:29,772 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:33,724 [DEBUG] No speech recognized in chunk
+2025-09-28 14:42:33,724 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:41,152 [DEBUG] No speech recognized in chunk
+2025-09-28 14:42:41,153 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:44,927 [DEBUG] No speech recognized in chunk
+2025-09-28 14:42:44,927 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:48,720 [DEBUG] No speech recognized in chunk
+2025-09-28 14:42:48,720 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:53,003 [DEBUG] No speech recognized in chunk
+2025-09-28 14:42:53,003 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:42:56,999 [DEBUG] No speech recognized in chunk
+2025-09-28 14:42:56,999 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:43:00,863 [DEBUG] No speech recognized in chunk
+2025-09-28 14:43:00,863 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:43:04,649 [DEBUG] No speech recognized in chunk
+2025-09-28 14:43:04,649 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:43:10,132 [DEBUG] No speech recognized in chunk
+2025-09-28 14:43:10,132 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:43:15,492 [DEBUG] No speech recognized in chunk
+2025-09-28 14:43:15,493 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:43:19,585 [DEBUG] No speech recognized in chunk
+2025-09-28 14:43:19,585 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:43:26,658 [DEBUG] No speech recognized in chunk
+2025-09-28 14:43:26,658 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:43:37,001 [DEBUG] No speech recognized in chunk
+2025-09-28 14:43:37,001 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:43:40,985 [DEBUG] No speech recognized in chunk
+2025-09-28 14:43:40,985 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:43:44,879 [DEBUG] No speech recognized in chunk
+2025-09-28 14:43:44,879 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:43:48,748 [DEBUG] No speech recognized in chunk
+2025-09-28 14:43:48,748 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:43:59,059 [DEBUG] No speech recognized in chunk
+2025-09-28 14:43:59,059 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:03,153 [DEBUG] No speech recognized in chunk
+2025-09-28 14:44:03,154 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:07,178 [DEBUG] No speech recognized in chunk
+2025-09-28 14:44:07,178 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:13,724 [DEBUG] No speech recognized in chunk
+2025-09-28 14:44:13,724 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:17,532 [DEBUG] No speech recognized in chunk
+2025-09-28 14:44:17,532 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:21,416 [DEBUG] No speech recognized in chunk
+2025-09-28 14:44:21,416 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:25,306 [DEBUG] No speech recognized in chunk
+2025-09-28 14:44:25,306 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:29,625 [INFO] Recognized: ringtone
+2025-09-28 14:44:29,626 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'ringtone', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:14:29.626904Z'}
+2025-09-28 14:44:29,626 [DEBUG] DEBOUNCE: phrase='ringtone' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:44:29,626 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:44:29,626 [DEBUG] Jaccard(text,phrase) = 0.000 for text='ringtone' phrase='guard my room'
+2025-09-28 14:44:29,626 [DEBUG] Jaccard(text,phrase) = 0.000 for text='ringtone' phrase='start guarding'
+2025-09-28 14:44:29,626 [DEBUG] Jaccard(text,phrase) = 0.000 for text='ringtone' phrase='stop guarding'
+2025-09-28 14:44:29,626 [DEBUG] Jaccard(text,phrase) = 0.000 for text='ringtone' phrase='disarm'
+2025-09-28 14:44:29,626 [DEBUG] MATCH CHECK: phrase='ringtone' is_activation=False is_deactivation=False
+2025-09-28 14:44:29,626 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:44:29,626 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:34,569 [DEBUG] No speech recognized in chunk
+2025-09-28 14:44:34,569 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:38,553 [INFO] Recognized: aur kya kar rahe hain
+2025-09-28 14:44:38,554 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'aur kya kar rahe hain', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:14:38.553380Z'}
+2025-09-28 14:44:38,554 [DEBUG] DEBOUNCE: phrase='aur kya kar rahe hain' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:44:38,554 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:44:38,554 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur kya kar rahe hain' phrase='guard my room'
+2025-09-28 14:44:38,554 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur kya kar rahe hain' phrase='start guarding'
+2025-09-28 14:44:38,554 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur kya kar rahe hain' phrase='stop guarding'
+2025-09-28 14:44:38,554 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur kya kar rahe hain' phrase='disarm'
+2025-09-28 14:44:38,554 [DEBUG] MATCH CHECK: phrase='aur kya kar rahe hain' is_activation=False is_deactivation=False
+2025-09-28 14:44:38,555 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:44:38,555 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:42,735 [INFO] Recognized: aur kya karna hai
+2025-09-28 14:44:42,736 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'aur kya karna hai', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:14:42.735280Z'}
+2025-09-28 14:44:42,736 [DEBUG] DEBOUNCE: phrase='aur kya karna hai' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:44:42,736 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding'] , deactivation=['stop guarding', 'disarm']
+2025-09-28 14:44:42,736 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur kya karna hai' phrase='guard my room'
+2025-09-28 14:44:42,736 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur kya karna hai' phrase='start guarding'
+2025-09-28 14:44:42,736 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur kya karna hai' phrase='stop guarding'
+2025-09-28 14:44:42,736 [DEBUG] Jaccard(text,phrase) = 0.000 for text='aur kya karna hai' phrase='disarm'
+2025-09-28 14:44:42,736 [DEBUG] MATCH CHECK: phrase='aur kya karna hai' is_activation=False is_deactivation=False
+2025-09-28 14:44:42,736 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:44:42,736 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:46,745 [DEBUG] No speech recognized in chunk
+2025-09-28 14:44:46,745 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:50,547 [DEBUG] No speech recognized in chunk
+2025-09-28 14:44:50,547 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:44:51,843 [DEBUG] Event: {'type': 'system_stopping', 'timestamp': '2025-09-28T09:14:51.843733Z'}
+2025-09-28 14:44:54,368 [DEBUG] No speech recognized in chunk
+2025-09-28 14:44:54,368 [DEBUG] Exit listen loop
+2025-09-28 14:44:54,368 [INFO] VoiceActivator listening stopped
+2025-09-28 14:44:54,369 [DEBUG] Logged event: {'type': 'listener_stopped', 'mode': 'idle', 'timestamp': '2025-09-28T09:14:54.369567Z'}
+2025-09-28 14:44:54,369 [INFO] TTS engine stopped.
+2025-09-28 14:44:54,370 [DEBUG] Event: {'type': 'system_stopped', 'timestamp': '2025-09-28T09:14:54.370564Z'}
+2025-09-28 14:45:19,193 [INFO] Loaded enrollments: ['Aman']
+2025-09-28 14:45:19,335 [INFO] TTS engine available and ready.
+2025-09-28 14:45:19,336 [DEBUG] VoiceActivator config: repeats=1 debounce=3.0 chunk=3.0 fuzzy=0.40 asr=speech_recognition
+2025-09-28 14:47:40,667 [INFO] Loaded enrollments: ['Aman']
+2025-09-28 14:47:40,807 [INFO] TTS engine available and ready.
+2025-09-28 14:47:40,808 [DEBUG] VoiceActivator config: repeats=1 debounce=3.0 chunk=3.0 fuzzy=0.40 asr=speech_recognition
+2025-09-28 14:47:58,904 [DEBUG] Event: {'type': 'enhanced_system_initialized', 'timestamp': '2025-09-28T09:17:58.904897Z'}
+2025-09-28 14:47:58,906 [DEBUG] Enter listen loop (sd backend) asr=speech_recognition
+2025-09-28 14:47:58,907 [INFO] VoiceActivator listening started
+2025-09-28 14:47:58,907 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:47:58,908 [DEBUG] Logged event: {'type': 'listener_started', 'asr_backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:17:58.907587Z'}
+2025-09-28 14:47:58,908 [DEBUG] Started TTS thread for: 'Enhanced security system ready. Camera display active. Say 'guard my room' to activate security monitoring or use keyboard controls for additional features.'
+2025-09-28 14:47:58,909 [DEBUG] Event: {'type': 'enhanced_system_started', 'timestamp': '2025-09-28T09:17:58.908679Z'}
+2025-09-28 14:47:58,981 [INFO] TTS speaking: 'Enhanced security system ready. Camera display active. Say 'guard my room' to activate security monitoring or use keyboard controls for additional features.'
+2025-09-28 14:48:10,801 [INFO] TTS completed: 'Enhanced security system ready. Camera display active. Say 'guard my room' to activate security monitoring or use keyboard controls for additional features.'
+2025-09-28 14:48:12,562 [DEBUG] No speech recognized in chunk
+2025-09-28 14:48:12,562 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:48:16,515 [DEBUG] No speech recognized in chunk
+2025-09-28 14:48:16,515 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:48:20,600 [INFO] Recognized: guard my room
+2025-09-28 14:48:20,601 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'guard my room', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:18:20.600594Z'}
+2025-09-28 14:48:20,601 [DEBUG] DEBOUNCE: phrase='guard my room' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:48:20,601 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 14:48:20,601 [DEBUG] MATCH (substring) text='guard my room' phrase='guard my room'
+2025-09-28 14:48:20,601 [DEBUG] Jaccard(text,phrase) = 0.000 for text='guard my room' phrase='stop guarding'
+2025-09-28 14:48:20,601 [DEBUG] Jaccard(text,phrase) = 0.000 for text='guard my room' phrase='disarm'
+2025-09-28 14:48:20,601 [DEBUG] Jaccard(text,phrase) = 0.000 for text='guard my room' phrase='deactivate security'
+2025-09-28 14:48:20,601 [DEBUG] MATCH CHECK: phrase='guard my room' is_activation=True is_deactivation=False
+2025-09-28 14:48:20,601 [INFO] Activation phrase accepted: 'guard my room'
+2025-09-28 14:48:20,602 [DEBUG] Logged event: {'type': 'guard_activated', 'mode': 'guard', 'timestamp': '2025-09-28T09:18:20.601450Z'}
+2025-09-28 14:48:20,602 [INFO] Guard state changed -> activated
+2025-09-28 14:48:20,602 [INFO] >>> GUARD MODE: ON  (Guarding active) >>>
+2025-09-28 14:48:20,603 [DEBUG] Event: {'type': 'guard_activated', 'method': 'voice', 'timestamp': '2025-09-28T09:18:20.602448Z'}
+2025-09-28 14:48:20,604 [DEBUG] Started TTS thread for: 'Guard mode activated. Enhanced monitoring active.'
+2025-09-28 14:48:20,604 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:48:20,651 [INFO] TTS speaking: 'Guard mode activated. Enhanced monitoring active.'
+2025-09-28 14:48:25,394 [INFO] TTS completed: 'Guard mode activated. Enhanced monitoring active.'
+2025-09-28 14:48:29,968 [DEBUG] No speech recognized in chunk
+2025-09-28 14:48:29,968 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:48:36,534 [DEBUG] No speech recognized in chunk
+2025-09-28 14:48:36,535 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:48:46,238 [DEBUG] Event: {'type': 'intrusion_started', 'reason': 'unknown_detected', 'timestamp': '2025-09-28T09:18:46.237768Z'}
+2025-09-28 14:48:46,239 [DEBUG] Started TTS thread for: 'Who are you?'
+2025-09-28 14:48:46,298 [INFO] TTS speaking: 'Who are you?'
+2025-09-28 14:48:47,974 [INFO] TTS completed: 'Who are you?'
+2025-09-28 14:48:50,241 [DEBUG] No speech recognized in chunk
+2025-09-28 14:48:50,242 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:48:51,863 [DEBUG] Event: {'type': 'escalation', 'level': 2, 'msg': 'please_leave', 'timestamp': '2025-09-28T09:18:51.862689Z'}
+2025-09-28 14:48:51,865 [DEBUG] Started TTS thread for: 'Please leave immediately!'
+2025-09-28 14:48:51,923 [INFO] TTS speaking: 'Please leave immediately!'
+2025-09-28 14:48:55,940 [INFO] TTS completed: 'Please leave immediately!'
+2025-09-28 14:48:56,928 [DEBUG] Event: {'type': 'escalation', 'level': 3, 'msg': 'alarm_and_snapshot', 'timestamp': '2025-09-28T09:18:56.927202Z'}
+2025-09-28 14:48:56,930 [DEBUG] Started TTS thread for: 'Security breach! Authorities have been notified!'
+2025-09-28 14:48:56,932 [INFO] Alarm started (simpleaudio).
+2025-09-28 14:48:57,003 [DEBUG] Event: {'type': 'snapshot_saved', 'path': 'C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\intruder_snapshot_20250928_091856.jpg', 'timestamp': '2025-09-28T09:18:57.000746Z'}
+2025-09-28 14:48:57,055 [INFO] TTS speaking: 'Security breach! Authorities have been notified!'
+2025-09-28 14:48:58,239 [DEBUG] Event: {'type': 'intrusion_ended', 'timestamp': '2025-09-28T09:18:58.237373Z'}
+2025-09-28 14:48:58,242 [DEBUG] Event: {'type': 'intrusion_ended', 'timestamp': '2025-09-28T09:18:58.241961Z'}
+2025-09-28 14:48:58,511 [INFO] Alarm stopped.
+2025-09-28 14:48:58,511 [INFO] Alarm stopped.
+2025-09-28 14:49:00,476 [DEBUG] Event: {'type': 'intrusion_started', 'reason': 'unknown_detected', 'timestamp': '2025-09-28T09:19:00.476418Z'}
+2025-09-28 14:49:00,477 [DEBUG] Started TTS thread for: 'Who are you?'
+2025-09-28 14:49:01,635 [INFO] TTS completed: 'Security breach! Authorities have been notified!'
+2025-09-28 14:49:02,396 [DEBUG] Event: {'type': 'intrusion_ended', 'timestamp': '2025-09-28T09:19:02.394252Z'}
+2025-09-28 14:49:02,397 [INFO] TTS speaking: 'Who are you?'
+2025-09-28 14:49:03,982 [DEBUG] No speech recognized in chunk
+2025-09-28 14:49:03,982 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:49:03,984 [INFO] TTS completed: 'Who are you?'
+2025-09-28 14:49:11,832 [DEBUG] Event: {'type': 'intrusion_started', 'reason': 'unknown_detected', 'timestamp': '2025-09-28T09:19:11.831130Z'}
+2025-09-28 14:49:11,834 [DEBUG] Started TTS thread for: 'Who are you?'
+2025-09-28 14:49:11,876 [INFO] TTS speaking: 'Who are you?'
+2025-09-28 14:49:12,759 [DEBUG] No speech recognized in chunk
+2025-09-28 14:49:12,759 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:49:13,766 [INFO] TTS completed: 'Who are you?'
+2025-09-28 14:49:17,542 [DEBUG] Event: {'type': 'escalation', 'level': 2, 'msg': 'please_leave', 'timestamp': '2025-09-28T09:19:17.541413Z'}
+2025-09-28 14:49:17,544 [DEBUG] Started TTS thread for: 'Please leave immediately!'
+2025-09-28 14:49:17,596 [INFO] TTS speaking: 'Please leave immediately!'
+2025-09-28 14:49:20,475 [INFO] TTS completed: 'Please leave immediately!'
+2025-09-28 14:49:22,503 [DEBUG] Event: {'type': 'escalation', 'level': 3, 'msg': 'alarm_and_snapshot', 'timestamp': '2025-09-28T09:19:22.502889Z'}
+2025-09-28 14:49:22,505 [DEBUG] Started TTS thread for: 'Security breach! Authorities have been notified!'
+2025-09-28 14:49:22,507 [INFO] Alarm started (simpleaudio).
+2025-09-28 14:49:22,585 [DEBUG] Event: {'type': 'snapshot_saved', 'path': 'C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\intruder_snapshot_20250928_091922.jpg', 'timestamp': '2025-09-28T09:19:22.583504Z'}
+2025-09-28 14:49:22,645 [INFO] TTS speaking: 'Security breach! Authorities have been notified!'
+2025-09-28 14:49:26,885 [DEBUG] Event: {'type': 'intrusion_ended', 'timestamp': '2025-09-28T09:19:26.884843Z'}
+2025-09-28 14:49:26,910 [DEBUG] Event: {'type': 'intrusion_ended', 'timestamp': '2025-09-28T09:19:26.908919Z'}
+2025-09-28 14:49:27,065 [INFO] Alarm stopped.
+2025-09-28 14:49:27,065 [INFO] Alarm stopped.
+2025-09-28 14:49:27,183 [INFO] TTS completed: 'Security breach! Authorities have been notified!'
+2025-09-28 14:49:31,896 [DEBUG] No speech recognized in chunk
+2025-09-28 14:49:31,896 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:49:37,641 [INFO] Recognized: motion
+2025-09-28 14:49:37,642 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'motion', 'backend': 'speech_recognition', 'mode': 'guard', 'timestamp': '2025-09-28T09:19:37.642030Z'}
+2025-09-28 14:49:37,643 [DEBUG] DEBOUNCE: phrase='motion' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:49:37,643 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 14:49:37,643 [DEBUG] Jaccard(text,phrase) = 0.000 for text='motion' phrase='guard my room'
+2025-09-28 14:49:37,643 [DEBUG] Jaccard(text,phrase) = 0.000 for text='motion' phrase='start guarding'
+2025-09-28 14:49:37,643 [DEBUG] Jaccard(text,phrase) = 0.000 for text='motion' phrase='activate security'
+2025-09-28 14:49:37,643 [DEBUG] Jaccard(text,phrase) = 0.000 for text='motion' phrase='stop guarding'
+2025-09-28 14:49:37,643 [DEBUG] Jaccard(text,phrase) = 0.000 for text='motion' phrase='disarm'
+2025-09-28 14:49:37,644 [DEBUG] Jaccard(text,phrase) = 0.000 for text='motion' phrase='deactivate security'
+2025-09-28 14:49:37,644 [DEBUG] MATCH CHECK: phrase='motion' is_activation=False is_deactivation=False
+2025-09-28 14:49:37,644 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:49:37,644 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:49:37,646 [DEBUG] Event: {'type': 'intrusion_started', 'reason': 'unknown_detected', 'timestamp': '2025-09-28T09:19:37.645046Z'}
+2025-09-28 14:49:37,647 [DEBUG] Started TTS thread for: 'Who are you?'
+2025-09-28 14:49:37,693 [INFO] TTS speaking: 'Who are you?'
+2025-09-28 14:49:37,921 [DEBUG] Event: {'type': 'intrusion_ended', 'timestamp': '2025-09-28T09:19:37.921782Z'}
+2025-09-28 14:49:39,362 [INFO] TTS completed: 'Who are you?'
+2025-09-28 14:51:47,994 [INFO] Loaded enrollments: ['Aman']
+2025-09-28 14:51:48,326 [INFO] TTS engine available and ready.
+2025-09-28 14:51:48,327 [DEBUG] VoiceActivator config: repeats=1 debounce=3.0 chunk=3.0 fuzzy=0.40 asr=speech_recognition
+2025-09-28 14:52:12,546 [DEBUG] Event: {'type': 'enhanced_system_initialized', 'timestamp': '2025-09-28T09:22:12.545147Z'}
+2025-09-28 14:52:12,548 [DEBUG] Enter listen loop (sd backend) asr=speech_recognition
+2025-09-28 14:52:12,548 [INFO] VoiceActivator listening started
+2025-09-28 14:52:12,548 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:52:12,550 [DEBUG] Logged event: {'type': 'listener_started', 'asr_backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:22:12.550141Z'}
+2025-09-28 14:52:12,552 [DEBUG] Started TTS thread for: 'Enhanced security system ready. Camera display active. Say 'guard my room' to activate security monitoring or use keyboard controls for additional features.'
+2025-09-28 14:52:12,552 [DEBUG] Event: {'type': 'enhanced_system_started', 'timestamp': '2025-09-28T09:22:12.552131Z'}
+2025-09-28 14:52:12,681 [INFO] TTS speaking: 'Enhanced security system ready. Camera display active. Say 'guard my room' to activate security monitoring or use keyboard controls for additional features.'
+2025-09-28 14:52:23,101 [DEBUG] No speech recognized in chunk
+2025-09-28 14:52:23,102 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:52:25,094 [INFO] TTS completed: 'Enhanced security system ready. Camera display active. Say 'guard my room' to activate security monitoring or use keyboard controls for additional features.'
+2025-09-28 14:52:34,939 [DEBUG] No speech recognized in chunk
+2025-09-28 14:52:34,939 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:52:43,562 [DEBUG] No speech recognized in chunk
+2025-09-28 14:52:43,563 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:52:43,597 [DEBUG] Event: {'type': 'manual_photo_saved', 'path': 'C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\manual_photo_20250928_092243.jpg', 'timestamp': '2025-09-28T09:22:43.596461Z'}
+2025-09-28 14:52:45,524 [DEBUG] Event: {'type': 'manual_photo_saved', 'path': 'C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\manual_photo_20250928_092245.jpg', 'timestamp': '2025-09-28T09:22:45.523348Z'}
+2025-09-28 14:52:49,207 [DEBUG] No speech recognized in chunk
+2025-09-28 14:52:49,207 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:52:54,172 [INFO] Recognized: uske
+2025-09-28 14:52:54,174 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'uske', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:22:54.173573Z'}
+2025-09-28 14:52:54,175 [DEBUG] DEBOUNCE: phrase='uske' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:52:54,176 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 14:52:54,176 [DEBUG] Jaccard(text,phrase) = 0.000 for text='uske' phrase='guard my room'
+2025-09-28 14:52:54,176 [DEBUG] Jaccard(text,phrase) = 0.000 for text='uske' phrase='start guarding'
+2025-09-28 14:52:54,176 [DEBUG] Jaccard(text,phrase) = 0.000 for text='uske' phrase='activate security'
+2025-09-28 14:52:54,176 [DEBUG] Jaccard(text,phrase) = 0.000 for text='uske' phrase='stop guarding'
+2025-09-28 14:52:54,176 [DEBUG] Jaccard(text,phrase) = 0.000 for text='uske' phrase='disarm'
+2025-09-28 14:52:54,177 [DEBUG] Jaccard(text,phrase) = 0.000 for text='uske' phrase='deactivate security'
+2025-09-28 14:52:54,177 [DEBUG] MATCH CHECK: phrase='uske' is_activation=False is_deactivation=False
+2025-09-28 14:52:54,177 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:52:54,177 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:52:58,713 [DEBUG] No speech recognized in chunk
+2025-09-28 14:52:58,713 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:53:03,628 [DEBUG] No speech recognized in chunk
+2025-09-28 14:53:03,629 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:53:08,127 [DEBUG] No speech recognized in chunk
+2025-09-28 14:53:08,127 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:53:12,480 [DEBUG] No speech recognized in chunk
+2025-09-28 14:53:12,480 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:53:19,706 [DEBUG] No speech recognized in chunk
+2025-09-28 14:53:19,707 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:53:24,181 [DEBUG] No speech recognized in chunk
+2025-09-28 14:53:24,181 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:53:28,608 [DEBUG] No speech recognized in chunk
+2025-09-28 14:53:28,608 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:53:42,872 [DEBUG] No speech recognized in chunk
+2025-09-28 14:53:42,872 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:53:47,164 [DEBUG] No speech recognized in chunk
+2025-09-28 14:53:47,165 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:53:52,548 [DEBUG] No speech recognized in chunk
+2025-09-28 14:53:52,548 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:53:56,794 [DEBUG] No speech recognized in chunk
+2025-09-28 14:53:56,795 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:00,742 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:00,743 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:04,619 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:04,620 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:12,368 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:12,368 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:16,170 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:16,170 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:20,023 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:20,023 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:23,848 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:23,848 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:27,775 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:27,775 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:31,651 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:31,651 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:35,413 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:35,413 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:39,335 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:39,335 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:43,280 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:43,281 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:47,239 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:47,239 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:51,212 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:51,212 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:55,068 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:55,069 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:54:59,079 [DEBUG] No speech recognized in chunk
+2025-09-28 14:54:59,080 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:02,896 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:02,896 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:08,409 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:08,409 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:12,706 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:12,706 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:17,187 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:17,187 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:21,830 [INFO] Recognized: cal 2:00 3:00
+2025-09-28 14:55:21,831 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'cal 2:00 3:00', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:25:21.830127Z'}
+2025-09-28 14:55:21,831 [DEBUG] DEBOUNCE: phrase='cal 2:00 3:00' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:55:21,831 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 14:55:21,831 [DEBUG] Jaccard(text,phrase) = 0.000 for text='cal 2:00 3:00' phrase='guard my room'
+2025-09-28 14:55:21,831 [DEBUG] Jaccard(text,phrase) = 0.000 for text='cal 2:00 3:00' phrase='start guarding'
+2025-09-28 14:55:21,831 [DEBUG] Jaccard(text,phrase) = 0.000 for text='cal 2:00 3:00' phrase='activate security'
+2025-09-28 14:55:21,831 [DEBUG] Jaccard(text,phrase) = 0.000 for text='cal 2:00 3:00' phrase='stop guarding'
+2025-09-28 14:55:21,831 [DEBUG] Jaccard(text,phrase) = 0.000 for text='cal 2:00 3:00' phrase='disarm'
+2025-09-28 14:55:21,831 [DEBUG] Jaccard(text,phrase) = 0.000 for text='cal 2:00 3:00' phrase='deactivate security'
+2025-09-28 14:55:21,832 [DEBUG] MATCH CHECK: phrase='cal 2:00 3:00' is_activation=False is_deactivation=False
+2025-09-28 14:55:21,832 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:55:21,832 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:25,798 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:25,798 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:29,754 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:29,755 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:33,938 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:33,939 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:37,911 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:37,911 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:41,851 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:41,852 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:45,576 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:45,577 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:49,547 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:49,548 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:53,540 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:53,540 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:55:57,895 [DEBUG] No speech recognized in chunk
+2025-09-28 14:55:57,895 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:01,708 [DEBUG] No speech recognized in chunk
+2025-09-28 14:56:01,708 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:05,681 [DEBUG] No speech recognized in chunk
+2025-09-28 14:56:05,681 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:09,626 [DEBUG] No speech recognized in chunk
+2025-09-28 14:56:09,626 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:14,783 [DEBUG] No speech recognized in chunk
+2025-09-28 14:56:14,784 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:19,068 [DEBUG] No speech recognized in chunk
+2025-09-28 14:56:19,068 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:27,096 [DEBUG] No speech recognized in chunk
+2025-09-28 14:56:27,096 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:34,657 [DEBUG] No speech recognized in chunk
+2025-09-28 14:56:34,657 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:38,513 [DEBUG] No speech recognized in chunk
+2025-09-28 14:56:38,513 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:42,426 [DEBUG] No speech recognized in chunk
+2025-09-28 14:56:42,426 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:46,386 [DEBUG] No speech recognized in chunk
+2025-09-28 14:56:46,386 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:51,550 [DEBUG] No speech recognized in chunk
+2025-09-28 14:56:51,550 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:55,669 [INFO] Recognized: genetic
+2025-09-28 14:56:55,670 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'genetic', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:26:55.670169Z'}
+2025-09-28 14:56:55,671 [DEBUG] DEBOUNCE: phrase='genetic' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:56:55,671 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 14:56:55,671 [DEBUG] Jaccard(text,phrase) = 0.000 for text='genetic' phrase='guard my room'
+2025-09-28 14:56:55,671 [DEBUG] Jaccard(text,phrase) = 0.000 for text='genetic' phrase='start guarding'
+2025-09-28 14:56:55,671 [DEBUG] Jaccard(text,phrase) = 0.000 for text='genetic' phrase='activate security'
+2025-09-28 14:56:55,671 [DEBUG] Jaccard(text,phrase) = 0.000 for text='genetic' phrase='stop guarding'
+2025-09-28 14:56:55,671 [DEBUG] Jaccard(text,phrase) = 0.000 for text='genetic' phrase='disarm'
+2025-09-28 14:56:55,671 [DEBUG] Jaccard(text,phrase) = 0.000 for text='genetic' phrase='deactivate security'
+2025-09-28 14:56:55,671 [DEBUG] MATCH CHECK: phrase='genetic' is_activation=False is_deactivation=False
+2025-09-28 14:56:55,671 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:56:55,671 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:56:59,692 [DEBUG] No speech recognized in chunk
+2025-09-28 14:56:59,692 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:57:03,527 [DEBUG] No speech recognized in chunk
+2025-09-28 14:57:03,527 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:57:07,476 [DEBUG] No speech recognized in chunk
+2025-09-28 14:57:07,477 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:57:11,464 [DEBUG] No speech recognized in chunk
+2025-09-28 14:57:11,464 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:57:15,306 [DEBUG] No speech recognized in chunk
+2025-09-28 14:57:15,306 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:57:19,335 [DEBUG] No speech recognized in chunk
+2025-09-28 14:57:19,335 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:57:23,280 [DEBUG] No speech recognized in chunk
+2025-09-28 14:57:23,280 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:57:30,046 [DEBUG] No speech recognized in chunk
+2025-09-28 14:57:30,046 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:57:36,199 [DEBUG] No speech recognized in chunk
+2025-09-28 14:57:36,199 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:57:42,000 [DEBUG] No speech recognized in chunk
+2025-09-28 14:57:42,000 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:57:48,106 [INFO] Recognized: han bhai
+2025-09-28 14:57:48,108 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'han bhai', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:27:48.107182Z'}
+2025-09-28 14:57:48,108 [DEBUG] DEBOUNCE: phrase='han bhai' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:57:48,108 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 14:57:48,108 [DEBUG] Jaccard(text,phrase) = 0.000 for text='han bhai' phrase='guard my room'
+2025-09-28 14:57:48,108 [DEBUG] Jaccard(text,phrase) = 0.000 for text='han bhai' phrase='start guarding'
+2025-09-28 14:57:48,108 [DEBUG] Jaccard(text,phrase) = 0.000 for text='han bhai' phrase='activate security'
+2025-09-28 14:57:48,108 [DEBUG] Jaccard(text,phrase) = 0.000 for text='han bhai' phrase='stop guarding'
+2025-09-28 14:57:48,109 [DEBUG] Jaccard(text,phrase) = 0.000 for text='han bhai' phrase='disarm'
+2025-09-28 14:57:48,109 [DEBUG] Jaccard(text,phrase) = 0.000 for text='han bhai' phrase='deactivate security'
+2025-09-28 14:57:48,109 [DEBUG] MATCH CHECK: phrase='han bhai' is_activation=False is_deactivation=False
+2025-09-28 14:57:48,109 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 14:57:48,109 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:57:52,382 [DEBUG] No speech recognized in chunk
+2025-09-28 14:57:52,383 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:57:53,991 [DEBUG] Event: {'type': 'enhanced_system_stopping', 'timestamp': '2025-09-28T09:27:53.991975Z'}
+2025-09-28 14:57:56,244 [DEBUG] No speech recognized in chunk
+2025-09-28 14:57:56,244 [DEBUG] Exit listen loop
+2025-09-28 14:57:56,244 [INFO] VoiceActivator listening stopped
+2025-09-28 14:57:56,245 [DEBUG] Logged event: {'type': 'listener_stopped', 'mode': 'idle', 'timestamp': '2025-09-28T09:27:56.245981Z'}
+2025-09-28 14:57:56,245 [INFO] TTS engine stopped.
+2025-09-28 14:57:56,598 [DEBUG] Event: {'type': 'enhanced_system_stopped', 'timestamp': '2025-09-28T09:27:56.598243Z'}
+2025-09-28 14:59:01,724 [INFO] Loaded enrollments: ['Aman']
+2025-09-28 14:59:01,978 [INFO] TTS engine available and ready.
+2025-09-28 14:59:01,978 [DEBUG] VoiceActivator config: repeats=1 debounce=3.0 chunk=3.0 fuzzy=0.40 asr=speech_recognition
+2025-09-28 14:59:20,737 [DEBUG] Event: {'type': 'enhanced_system_initialized', 'timestamp': '2025-09-28T09:29:20.737622Z'}
+2025-09-28 14:59:20,738 [DEBUG] Enter listen loop (sd backend) asr=speech_recognition
+2025-09-28 14:59:20,738 [INFO] VoiceActivator listening started
+2025-09-28 14:59:20,738 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:59:20,739 [DEBUG] Logged event: {'type': 'listener_started', 'asr_backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:29:20.739578Z'}
+2025-09-28 14:59:20,741 [DEBUG] Started TTS thread for: 'Enhanced security system ready. Camera display active. Say guard my room to activate security monitoring.'
+2025-09-28 14:59:20,741 [DEBUG] Event: {'type': 'enhanced_system_started', 'timestamp': '2025-09-28T09:29:20.741577Z'}
+2025-09-28 14:59:20,859 [INFO] TTS speaking: 'Enhanced security system ready. Camera display active. Say guard my room to activate security monitoring.'
+2025-09-28 14:59:28,274 [DEBUG] No speech recognized in chunk
+2025-09-28 14:59:28,276 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:59:29,945 [INFO] TTS completed: 'Enhanced security system ready. Camera display active. Say guard my room to activate security monitoring.'
+2025-09-28 14:59:34,796 [DEBUG] No speech recognized in chunk
+2025-09-28 14:59:34,797 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:59:38,658 [DEBUG] No speech recognized in chunk
+2025-09-28 14:59:38,658 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:59:42,530 [INFO] Recognized: guard my room
+2025-09-28 14:59:42,531 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'guard my room', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:29:42.530065Z'}
+2025-09-28 14:59:42,531 [DEBUG] DEBOUNCE: phrase='guard my room' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 14:59:42,531 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 14:59:42,532 [DEBUG] MATCH (substring) text='guard my room' phrase='guard my room'
+2025-09-28 14:59:42,532 [DEBUG] Jaccard(text,phrase) = 0.000 for text='guard my room' phrase='stop guarding'
+2025-09-28 14:59:42,532 [DEBUG] Jaccard(text,phrase) = 0.000 for text='guard my room' phrase='disarm'
+2025-09-28 14:59:42,532 [DEBUG] Jaccard(text,phrase) = 0.000 for text='guard my room' phrase='deactivate security'
+2025-09-28 14:59:42,532 [DEBUG] MATCH CHECK: phrase='guard my room' is_activation=True is_deactivation=False
+2025-09-28 14:59:42,533 [INFO] Activation phrase accepted: 'guard my room'
+2025-09-28 14:59:42,533 [DEBUG] Logged event: {'type': 'guard_activated', 'mode': 'guard', 'timestamp': '2025-09-28T09:29:42.533089Z'}
+2025-09-28 14:59:42,533 [INFO] Guard state changed -> activated
+2025-09-28 14:59:42,534 [INFO] >>> GUARD MODE: ON  (Guarding active) >>>
+2025-09-28 14:59:42,535 [DEBUG] Event: {'type': 'guard_activated', 'method': 'voice', 'timestamp': '2025-09-28T09:29:42.535078Z'}
+2025-09-28 14:59:42,536 [DEBUG] Started TTS thread for: 'Guard mode activated. Monitoring for intruders.'
+2025-09-28 14:59:42,536 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:59:42,587 [INFO] TTS speaking: 'Guard mode activated. Monitoring for intruders.'
+2025-09-28 14:59:47,315 [INFO] TTS completed: 'Guard mode activated. Monitoring for intruders.'
+2025-09-28 14:59:47,928 [DEBUG] No speech recognized in chunk
+2025-09-28 14:59:47,928 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:59:52,726 [DEBUG] No speech recognized in chunk
+2025-09-28 14:59:52,726 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:59:55,942 [DEBUG] Event: {'type': 'intrusion_started', 'reason': 'unknown_detected', 'timestamp': '2025-09-28T09:29:55.942536Z'}
+2025-09-28 14:59:55,943 [DEBUG] Started TTS thread for: 'Who are you?'
+2025-09-28 14:59:56,010 [INFO] TTS speaking: 'Who are you?'
+2025-09-28 14:59:57,453 [DEBUG] No speech recognized in chunk
+2025-09-28 14:59:57,454 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 14:59:57,697 [INFO] TTS completed: 'Who are you?'
+2025-09-28 15:00:01,044 [DEBUG] Event: {'type': 'escalation', 'level': 2, 'msg': 'please_leave', 'timestamp': '2025-09-28T09:30:01.043598Z'}
+2025-09-28 15:00:01,045 [DEBUG] Started TTS thread for: 'Please leave immediately!'
+2025-09-28 15:00:01,127 [INFO] TTS speaking: 'Please leave immediately!'
+2025-09-28 15:00:03,512 [INFO] TTS completed: 'Please leave immediately!'
+2025-09-28 15:00:05,558 [DEBUG] No speech recognized in chunk
+2025-09-28 15:00:05,558 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:00:06,237 [DEBUG] Event: {'type': 'escalation', 'level': 3, 'msg': 'alarm_and_snapshot', 'timestamp': '2025-09-28T09:30:06.236322Z'}
+2025-09-28 15:00:06,238 [DEBUG] Started TTS thread for: 'Security breach! Authorities have been notified!'
+2025-09-28 15:00:06,239 [INFO] Alarm started (simpleaudio).
+2025-09-28 15:00:06,337 [DEBUG] Event: {'type': 'snapshot_saved', 'path': 'C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\intruder_snapshot_20250928_093006.jpg', 'timestamp': '2025-09-28T09:30:06.334415Z'}
+2025-09-28 15:00:06,404 [INFO] TTS speaking: 'Security breach! Authorities have been notified!'
+2025-09-28 15:00:10,038 [DEBUG] Event: {'type': 'intrusion_ended', 'timestamp': '2025-09-28T09:30:10.037082Z'}
+2025-09-28 15:00:10,175 [INFO] Alarm stopped.
+2025-09-28 15:00:10,958 [INFO] TTS completed: 'Security breach! Authorities have been notified!'
+2025-09-28 15:00:11,740 [DEBUG] No speech recognized in chunk
+2025-09-28 15:00:11,741 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:00:15,732 [DEBUG] No speech recognized in chunk
+2025-09-28 15:00:15,733 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:00:19,650 [DEBUG] No speech recognized in chunk
+2025-09-28 15:00:19,650 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:00:25,312 [DEBUG] No speech recognized in chunk
+2025-09-28 15:00:25,312 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:00:32,406 [DEBUG] No speech recognized in chunk
+2025-09-28 15:00:32,406 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:00:37,114 [DEBUG] Event: {'type': 'intrusion_started', 'reason': 'unknown_detected', 'timestamp': '2025-09-28T09:30:37.113757Z'}
+2025-09-28 15:00:37,115 [DEBUG] Started TTS thread for: 'Who are you?'
+2025-09-28 15:00:37,200 [INFO] TTS speaking: 'Who are you?'
+2025-09-28 15:00:37,928 [DEBUG] Event: {'type': 'intrusion_ended', 'timestamp': '2025-09-28T09:30:37.927153Z'}
+2025-09-28 15:00:38,828 [INFO] TTS completed: 'Who are you?'
+2025-09-28 15:00:40,290 [DEBUG] No speech recognized in chunk
+2025-09-28 15:00:40,290 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:00:44,833 [INFO] Recognized: stop garden
+2025-09-28 15:00:44,834 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'stop garden', 'backend': 'speech_recognition', 'mode': 'guard', 'timestamp': '2025-09-28T09:30:44.834581Z'}
+2025-09-28 15:00:44,834 [DEBUG] DEBOUNCE: phrase='stop garden' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 15:00:44,835 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 15:00:44,835 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='guard my room'
+2025-09-28 15:00:44,835 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='start guarding'
+2025-09-28 15:00:44,835 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='activate security'
+2025-09-28 15:00:44,835 [DEBUG] Jaccard(text,phrase) = 0.333 for text='stop garden' phrase='stop guarding'
+2025-09-28 15:00:44,835 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='disarm'
+2025-09-28 15:00:44,835 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='deactivate security'
+2025-09-28 15:00:44,835 [DEBUG] MATCH CHECK: phrase='stop garden' is_activation=False is_deactivation=False
+2025-09-28 15:00:44,835 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 15:00:44,835 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:00:48,866 [INFO] Recognized: stop garden
+2025-09-28 15:00:48,867 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'stop garden', 'backend': 'speech_recognition', 'mode': 'guard', 'timestamp': '2025-09-28T09:30:48.867766Z'}
+2025-09-28 15:00:48,867 [DEBUG] DEBOUNCE: phrase='stop garden' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 15:00:48,868 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 15:00:48,868 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='guard my room'
+2025-09-28 15:00:48,868 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='start guarding'
+2025-09-28 15:00:48,868 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='activate security'
+2025-09-28 15:00:48,868 [DEBUG] Jaccard(text,phrase) = 0.333 for text='stop garden' phrase='stop guarding'
+2025-09-28 15:00:48,868 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='disarm'
+2025-09-28 15:00:48,868 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='deactivate security'
+2025-09-28 15:00:48,868 [DEBUG] MATCH CHECK: phrase='stop garden' is_activation=False is_deactivation=False
+2025-09-28 15:00:48,868 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 15:00:48,868 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:00:52,982 [INFO] Recognized: stop garden
+2025-09-28 15:00:52,983 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'stop garden', 'backend': 'speech_recognition', 'mode': 'guard', 'timestamp': '2025-09-28T09:30:52.983550Z'}
+2025-09-28 15:00:52,983 [DEBUG] DEBOUNCE: phrase='stop garden' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 15:00:52,984 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 15:00:52,984 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='guard my room'
+2025-09-28 15:00:52,984 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='start guarding'
+2025-09-28 15:00:52,984 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='activate security'
+2025-09-28 15:00:52,984 [DEBUG] Jaccard(text,phrase) = 0.333 for text='stop garden' phrase='stop guarding'
+2025-09-28 15:00:52,984 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='disarm'
+2025-09-28 15:00:52,984 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='deactivate security'
+2025-09-28 15:00:52,984 [DEBUG] MATCH CHECK: phrase='stop garden' is_activation=False is_deactivation=False
+2025-09-28 15:00:52,984 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 15:00:52,984 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:00:57,172 [INFO] Recognized: stop garden
+2025-09-28 15:00:57,173 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'stop garden', 'backend': 'speech_recognition', 'mode': 'guard', 'timestamp': '2025-09-28T09:30:57.172453Z'}
+2025-09-28 15:00:57,173 [DEBUG] DEBOUNCE: phrase='stop garden' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 15:00:57,173 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 15:00:57,173 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='guard my room'
+2025-09-28 15:00:57,173 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='start guarding'
+2025-09-28 15:00:57,173 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='activate security'
+2025-09-28 15:00:57,173 [DEBUG] Jaccard(text,phrase) = 0.333 for text='stop garden' phrase='stop guarding'
+2025-09-28 15:00:57,174 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='disarm'
+2025-09-28 15:00:57,174 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop garden' phrase='deactivate security'
+2025-09-28 15:00:57,174 [DEBUG] MATCH CHECK: phrase='stop garden' is_activation=False is_deactivation=False
+2025-09-28 15:00:57,174 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 15:00:57,174 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:01:01,720 [INFO] Recognized: top garden
+2025-09-28 15:01:01,721 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'top garden', 'backend': 'speech_recognition', 'mode': 'guard', 'timestamp': '2025-09-28T09:31:01.721112Z'}
+2025-09-28 15:01:01,721 [DEBUG] DEBOUNCE: phrase='top garden' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 15:01:01,721 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 15:01:01,722 [DEBUG] Jaccard(text,phrase) = 0.000 for text='top garden' phrase='guard my room'
+2025-09-28 15:01:01,722 [DEBUG] Jaccard(text,phrase) = 0.000 for text='top garden' phrase='start guarding'
+2025-09-28 15:01:01,722 [DEBUG] Jaccard(text,phrase) = 0.000 for text='top garden' phrase='activate security'
+2025-09-28 15:01:01,722 [DEBUG] Jaccard(text,phrase) = 0.000 for text='top garden' phrase='stop guarding'
+2025-09-28 15:01:01,722 [DEBUG] Jaccard(text,phrase) = 0.000 for text='top garden' phrase='disarm'
+2025-09-28 15:01:01,722 [DEBUG] Jaccard(text,phrase) = 0.000 for text='top garden' phrase='deactivate security'
+2025-09-28 15:01:01,722 [DEBUG] MATCH CHECK: phrase='top garden' is_activation=False is_deactivation=False
+2025-09-28 15:01:01,722 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 15:01:01,722 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:01:05,975 [INFO] Recognized: stop guarding
+2025-09-28 15:01:05,976 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'stop guarding', 'backend': 'speech_recognition', 'mode': 'guard', 'timestamp': '2025-09-28T09:31:05.975668Z'}
+2025-09-28 15:01:05,976 [DEBUG] DEBOUNCE: phrase='stop guarding' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 15:01:05,976 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 15:01:05,977 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop guarding' phrase='guard my room'
+2025-09-28 15:01:05,977 [DEBUG] Jaccard(text,phrase) = 0.333 for text='stop guarding' phrase='start guarding'
+2025-09-28 15:01:05,977 [DEBUG] Jaccard(text,phrase) = 0.000 for text='stop guarding' phrase='activate security'
+2025-09-28 15:01:05,977 [DEBUG] MATCH (substring) text='stop guarding' phrase='stop guarding'
+2025-09-28 15:01:05,977 [DEBUG] MATCH CHECK: phrase='stop guarding' is_activation=False is_deactivation=True
+2025-09-28 15:01:05,977 [INFO] Deactivation phrase accepted: 'stop guarding'
+2025-09-28 15:01:05,978 [DEBUG] Logged event: {'type': 'guard_deactivated', 'mode': 'idle', 'timestamp': '2025-09-28T09:31:05.977654Z'}
+2025-09-28 15:01:05,978 [INFO] Guard state changed -> deactivated
+2025-09-28 15:01:05,978 [INFO] <<< GUARD MODE: OFF (Idle) <<<
+2025-09-28 15:01:05,979 [DEBUG] Event: {'type': 'guard_deactivated', 'method': 'voice', 'timestamp': '2025-09-28T09:31:05.979656Z'}
+2025-09-28 15:01:05,980 [DEBUG] Started TTS thread for: 'Guard mode deactivated. Camera display continues.'
+2025-09-28 15:01:05,980 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:01:06,036 [INFO] TTS speaking: 'Guard mode deactivated. Camera display continues.'
+2025-09-28 15:01:11,089 [INFO] TTS completed: 'Guard mode deactivated. Camera display continues.'
+2025-09-28 15:01:12,685 [DEBUG] No speech recognized in chunk
+2025-09-28 15:01:12,685 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:01:21,861 [DEBUG] No speech recognized in chunk
+2025-09-28 15:01:21,861 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:01:29,428 [DEBUG] No speech recognized in chunk
+2025-09-28 15:01:29,428 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:01:36,297 [DEBUG] No speech recognized in chunk
+2025-09-28 15:01:36,297 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:01:41,017 [DEBUG] No speech recognized in chunk
+2025-09-28 15:01:41,017 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:01:45,884 [DEBUG] No speech recognized in chunk
+2025-09-28 15:01:45,884 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:01:49,807 [DEBUG] No speech recognized in chunk
+2025-09-28 15:01:49,807 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:01:53,608 [DEBUG] No speech recognized in chunk
+2025-09-28 15:01:53,608 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:01:58,825 [DEBUG] No speech recognized in chunk
+2025-09-28 15:01:58,826 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:02,747 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:02,748 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:06,639 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:06,640 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:10,455 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:10,455 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:14,368 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:14,368 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:18,139 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:18,139 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:22,123 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:22,123 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:26,041 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:26,041 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:31,265 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:31,266 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:35,348 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:35,348 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:39,426 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:39,426 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:44,136 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:44,136 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:48,064 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:48,064 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:54,222 [INFO] Recognized: screenshot lena yah karna
+2025-09-28 15:02:54,223 [DEBUG] Logged event: {'type': 'asr_recognition', 'recognized': 'screenshot lena yah karna', 'backend': 'speech_recognition', 'mode': 'idle', 'timestamp': '2025-09-28T09:32:54.222342Z'}
+2025-09-28 15:02:54,223 [DEBUG] DEBOUNCE: phrase='screenshot lena yah karna' timestamps=['0.00'] (required=1 within 3.00s)
+2025-09-28 15:02:54,223 [DEBUG] COMPARE lists: activation=['guard my room', 'start guarding', 'activate security'] , deactivation=['stop guarding', 'disarm', 'deactivate security']
+2025-09-28 15:02:54,223 [DEBUG] Jaccard(text,phrase) = 0.000 for text='screenshot lena yah karna' phrase='guard my room'
+2025-09-28 15:02:54,224 [DEBUG] Jaccard(text,phrase) = 0.000 for text='screenshot lena yah karna' phrase='start guarding'
+2025-09-28 15:02:54,224 [DEBUG] Jaccard(text,phrase) = 0.000 for text='screenshot lena yah karna' phrase='activate security'
+2025-09-28 15:02:54,224 [DEBUG] Jaccard(text,phrase) = 0.000 for text='screenshot lena yah karna' phrase='stop guarding'
+2025-09-28 15:02:54,224 [DEBUG] Jaccard(text,phrase) = 0.000 for text='screenshot lena yah karna' phrase='disarm'
+2025-09-28 15:02:54,224 [DEBUG] Jaccard(text,phrase) = 0.000 for text='screenshot lena yah karna' phrase='deactivate security'
+2025-09-28 15:02:54,224 [DEBUG] MATCH CHECK: phrase='screenshot lena yah karna' is_activation=False is_deactivation=False
+2025-09-28 15:02:54,224 [DEBUG] Phrase reached repeats but matched neither activation nor deactivation lists.
+2025-09-28 15:02:54,224 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:02:58,299 [DEBUG] No speech recognized in chunk
+2025-09-28 15:02:58,299 [DEBUG] Recording 3.00s -> frames=48000
+2025-09-28 15:03:02,122 [DEBUG] Event: {'type': 'enhanced_system_stopping', 'timestamp': '2025-09-28T09:33:02.122418Z'}
+2025-09-28 15:03:03,602 [DEBUG] No speech recognized in chunk
+2025-09-28 15:03:03,602 [DEBUG] Exit listen loop
+2025-09-28 15:03:03,602 [INFO] VoiceActivator listening stopped
+2025-09-28 15:03:03,603 [DEBUG] Logged event: {'type': 'listener_stopped', 'mode': 'idle', 'timestamp': '2025-09-28T09:33:03.603659Z'}
+2025-09-28 15:03:03,603 [INFO] TTS engine stopped.
+2025-09-28 15:03:03,967 [DEBUG] Event: {'type': 'enhanced_system_stopped', 'timestamp': '2025-09-28T09:33:03.967836Z'}

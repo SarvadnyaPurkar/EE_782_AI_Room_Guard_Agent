@@ -1,0 +1,98 @@
+{"type": "system_initialized", "timestamp": "2025-09-28T09:03:01.029343Z"}
+{"type": "listener_started", "asr_backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:03:01.031347Z"}
+{"type": "system_started", "timestamp": "2025-09-28T09:03:01.034747Z"}
+{"type": "asr_recognition", "recognized": "guard my room", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:03:29.837132Z"}
+{"type": "guard_activated", "mode": "guard", "timestamp": "2025-09-28T09:03:29.839135Z"}
+{"type": "guard_activated", "method": "voice", "timestamp": "2025-09-28T09:03:29.840135Z"}
+{"type": "intrusion_started", "reason": "unknown_detected", "timestamp": "2025-09-28T09:03:38.091081Z"}
+{"type": "intrusion_ended", "timestamp": "2025-09-28T09:03:42.979039Z"}
+{"type": "intrusion_started", "reason": "unknown_detected", "timestamp": "2025-09-28T09:04:05.487240Z"}
+{"type": "escalation", "level": 2, "msg": "please_leave", "timestamp": "2025-09-28T09:04:10.884646Z"}
+{"type": "escalation", "level": 3, "msg": "alarm_and_snapshot", "timestamp": "2025-09-28T09:04:16.057231Z"}
+{"type": "snapshot_saved", "path": "C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\intruder_snapshot_20250928_090416.jpg", "timestamp": "2025-09-28T09:04:16.136296Z"}
+{"type": "intrusion_ended", "timestamp": "2025-09-28T09:04:20.304748Z"}
+{"type": "intrusion_started", "reason": "unknown_detected", "timestamp": "2025-09-28T09:04:51.888875Z"}
+{"type": "escalation", "level": 2, "msg": "please_leave", "timestamp": "2025-09-28T09:04:57.838993Z"}
+{"type": "escalation", "level": 3, "msg": "alarm_and_snapshot", "timestamp": "2025-09-28T09:05:02.204699Z"}
+{"type": "snapshot_saved", "path": "C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\intruder_snapshot_20250928_090502.jpg", "timestamp": "2025-09-28T09:05:02.279623Z"}
+{"type": "intrusion_ended", "timestamp": "2025-09-28T09:05:05.277803Z"}
+{"type": "asr_recognition", "recognized": "android", "backend": "speech_recognition", "mode": "guard", "timestamp": "2025-09-28T09:06:15.925910Z"}
+{"type": "asr_recognition", "recognized": "images sev kar diya yah kar", "backend": "speech_recognition", "mode": "guard", "timestamp": "2025-09-28T09:07:04.807404Z"}
+{"type": "asr_recognition", "recognized": "top", "backend": "speech_recognition", "mode": "guard", "timestamp": "2025-09-28T09:07:22.318331Z"}
+{"type": "asr_recognition", "recognized": "stop guarding", "backend": "speech_recognition", "mode": "guard", "timestamp": "2025-09-28T09:07:26.352901Z"}
+{"type": "guard_deactivated", "mode": "idle", "timestamp": "2025-09-28T09:07:26.353782Z"}
+{"type": "guard_deactivated", "method": "voice", "timestamp": "2025-09-28T09:07:26.355773Z"}
+{"type": "asr_recognition", "recognized": "aur fir to", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:08:06.245855Z"}
+{"type": "asr_recognition", "recognized": "while the person is", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:08:43.058436Z"}
+{"type": "asr_recognition", "recognized": "camera on", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:09:15.969567Z"}
+{"type": "asr_recognition", "recognized": "aur kya kar rahe hain", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:10:16.681293Z"}
+{"type": "asr_recognition", "recognized": "fir yah enrollment wala ho gaya", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:10:34.958102Z"}
+{"type": "asr_recognition", "recognized": "vidmate", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:10:43.954234Z"}
+{"type": "asr_recognition", "recognized": "current alarm", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:12:05.445243Z"}
+{"type": "asr_recognition", "recognized": "tv activate", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:12:09.950045Z"}
+{"type": "asr_recognition", "recognized": "ringtone", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:14:29.626904Z"}
+{"type": "asr_recognition", "recognized": "aur kya kar rahe hain", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:14:38.553380Z"}
+{"type": "asr_recognition", "recognized": "aur kya karna hai", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:14:42.735280Z"}
+{"type": "system_stopping", "timestamp": "2025-09-28T09:14:51.843733Z"}
+{"type": "listener_stopped", "mode": "idle", "timestamp": "2025-09-28T09:14:54.369567Z"}
+{"type": "system_stopped", "timestamp": "2025-09-28T09:14:54.370564Z"}
+{"type": "enhanced_system_initialized", "timestamp": "2025-09-28T09:17:58.904897Z"}
+{"type": "listener_started", "asr_backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:17:58.907587Z"}
+{"type": "enhanced_system_started", "timestamp": "2025-09-28T09:17:58.908679Z"}
+{"type": "asr_recognition", "recognized": "guard my room", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:18:20.600594Z"}
+{"type": "guard_activated", "mode": "guard", "timestamp": "2025-09-28T09:18:20.601450Z"}
+{"type": "guard_activated", "method": "voice", "timestamp": "2025-09-28T09:18:20.602448Z"}
+{"type": "intrusion_started", "reason": "unknown_detected", "timestamp": "2025-09-28T09:18:46.237768Z"}
+{"type": "escalation", "level": 2, "msg": "please_leave", "timestamp": "2025-09-28T09:18:51.862689Z"}
+{"type": "escalation", "level": 3, "msg": "alarm_and_snapshot", "timestamp": "2025-09-28T09:18:56.927202Z"}
+{"type": "snapshot_saved", "path": "C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\intruder_snapshot_20250928_091856.jpg", "timestamp": "2025-09-28T09:18:57.000746Z"}
+{"type": "intrusion_ended", "timestamp": "2025-09-28T09:18:58.237373Z"}
+{"type": "intrusion_ended", "timestamp": "2025-09-28T09:18:58.241961Z"}
+{"type": "intrusion_started", "reason": "unknown_detected", "timestamp": "2025-09-28T09:19:00.476418Z"}
+{"type": "intrusion_ended", "timestamp": "2025-09-28T09:19:02.394252Z"}
+{"type": "intrusion_started", "reason": "unknown_detected", "timestamp": "2025-09-28T09:19:11.831130Z"}
+{"type": "escalation", "level": 2, "msg": "please_leave", "timestamp": "2025-09-28T09:19:17.541413Z"}
+{"type": "escalation", "level": 3, "msg": "alarm_and_snapshot", "timestamp": "2025-09-28T09:19:22.502889Z"}
+{"type": "snapshot_saved", "path": "C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\intruder_snapshot_20250928_091922.jpg", "timestamp": "2025-09-28T09:19:22.583504Z"}
+{"type": "intrusion_ended", "timestamp": "2025-09-28T09:19:26.884843Z"}
+{"type": "intrusion_ended", "timestamp": "2025-09-28T09:19:26.908919Z"}
+{"type": "asr_recognition", "recognized": "motion", "backend": "speech_recognition", "mode": "guard", "timestamp": "2025-09-28T09:19:37.642030Z"}
+{"type": "intrusion_started", "reason": "unknown_detected", "timestamp": "2025-09-28T09:19:37.645046Z"}
+{"type": "intrusion_ended", "timestamp": "2025-09-28T09:19:37.921782Z"}
+{"type": "enhanced_system_initialized", "timestamp": "2025-09-28T09:22:12.545147Z"}
+{"type": "listener_started", "asr_backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:22:12.550141Z"}
+{"type": "enhanced_system_started", "timestamp": "2025-09-28T09:22:12.552131Z"}
+{"type": "manual_photo_saved", "path": "C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\manual_photo_20250928_092243.jpg", "timestamp": "2025-09-28T09:22:43.596461Z"}
+{"type": "manual_photo_saved", "path": "C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\manual_photo_20250928_092245.jpg", "timestamp": "2025-09-28T09:22:45.523348Z"}
+{"type": "asr_recognition", "recognized": "uske", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:22:54.173573Z"}
+{"type": "asr_recognition", "recognized": "cal 2:00 3:00", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:25:21.830127Z"}
+{"type": "asr_recognition", "recognized": "genetic", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:26:55.670169Z"}
+{"type": "asr_recognition", "recognized": "han bhai", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:27:48.107182Z"}
+{"type": "enhanced_system_stopping", "timestamp": "2025-09-28T09:27:53.991975Z"}
+{"type": "listener_stopped", "mode": "idle", "timestamp": "2025-09-28T09:27:56.245981Z"}
+{"type": "enhanced_system_stopped", "timestamp": "2025-09-28T09:27:56.598243Z"}
+{"type": "enhanced_system_initialized", "timestamp": "2025-09-28T09:29:20.737622Z"}
+{"type": "listener_started", "asr_backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:29:20.739578Z"}
+{"type": "enhanced_system_started", "timestamp": "2025-09-28T09:29:20.741577Z"}
+{"type": "asr_recognition", "recognized": "guard my room", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:29:42.530065Z"}
+{"type": "guard_activated", "mode": "guard", "timestamp": "2025-09-28T09:29:42.533089Z"}
+{"type": "guard_activated", "method": "voice", "timestamp": "2025-09-28T09:29:42.535078Z"}
+{"type": "intrusion_started", "reason": "unknown_detected", "timestamp": "2025-09-28T09:29:55.942536Z"}
+{"type": "escalation", "level": 2, "msg": "please_leave", "timestamp": "2025-09-28T09:30:01.043598Z"}
+{"type": "escalation", "level": 3, "msg": "alarm_and_snapshot", "timestamp": "2025-09-28T09:30:06.236322Z"}
+{"type": "snapshot_saved", "path": "C:\\Users\\av215\\Downloads\\EE-782\\AI guard agent\\intruders\\intruder_snapshot_20250928_093006.jpg", "timestamp": "2025-09-28T09:30:06.334415Z"}
+{"type": "intrusion_ended", "timestamp": "2025-09-28T09:30:10.037082Z"}
+{"type": "intrusion_started", "reason": "unknown_detected", "timestamp": "2025-09-28T09:30:37.113757Z"}
+{"type": "intrusion_ended", "timestamp": "2025-09-28T09:30:37.927153Z"}
+{"type": "asr_recognition", "recognized": "stop garden", "backend": "speech_recognition", "mode": "guard", "timestamp": "2025-09-28T09:30:44.834581Z"}
+{"type": "asr_recognition", "recognized": "stop garden", "backend": "speech_recognition", "mode": "guard", "timestamp": "2025-09-28T09:30:48.867766Z"}
+{"type": "asr_recognition", "recognized": "stop garden", "backend": "speech_recognition", "mode": "guard", "timestamp": "2025-09-28T09:30:52.983550Z"}
+{"type": "asr_recognition", "recognized": "stop garden", "backend": "speech_recognition", "mode": "guard", "timestamp": "2025-09-28T09:30:57.172453Z"}
+{"type": "asr_recognition", "recognized": "top garden", "backend": "speech_recognition", "mode": "guard", "timestamp": "2025-09-28T09:31:01.721112Z"}
+{"type": "asr_recognition", "recognized": "stop guarding", "backend": "speech_recognition", "mode": "guard", "timestamp": "2025-09-28T09:31:05.975668Z"}
+{"type": "guard_deactivated", "mode": "idle", "timestamp": "2025-09-28T09:31:05.977654Z"}
+{"type": "guard_deactivated", "method": "voice", "timestamp": "2025-09-28T09:31:05.979656Z"}
+{"type": "asr_recognition", "recognized": "screenshot lena yah karna", "backend": "speech_recognition", "mode": "idle", "timestamp": "2025-09-28T09:32:54.222342Z"}
+{"type": "enhanced_system_stopping", "timestamp": "2025-09-28T09:33:02.122418Z"}
+{"type": "listener_stopped", "mode": "idle", "timestamp": "2025-09-28T09:33:03.603659Z"}
+{"type": "enhanced_system_stopped", "timestamp": "2025-09-28T09:33:03.967836Z"}
